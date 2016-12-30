@@ -1,5 +1,9 @@
 Welcome to the radio wiki!
 
+TODO: DeviceManager.cpp--> detect and actuate.
+
+TODO: Fix radio interrupt; filter the correct event.
+
 TODO: fix
 [Actuator][DEBUG] Setting componentIDEE
 [Actuator][DEBUG] existing componentID12
